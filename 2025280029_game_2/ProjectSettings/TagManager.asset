@@ -6,6 +6,7 @@ TagManager:
   tags:
   - HouseSpawn
   - OutsideSpawn
+  - Enemy
   layers:
   - Default
   - TransparentFX
