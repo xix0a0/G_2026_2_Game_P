@@ -10,8 +10,15 @@ public class Talk : MonoBehaviour
     public UnityEvent onChoice2;
     public GameObject prompt;
     public DialogueBox dialogueBox;
+    public DialogueLine[] linesAfterAdreaHouse;
     public void Say()
     {
+        if (StoryProgress.Instance.visitedAdreaHouse
+            && linesAfterAdreaHouse.Length > 0)
+        {
+            lines = linesAfterAdreaHouse;
+        }
+
         dialogueBox.Open(this);
     }
     void OnTriggerEnter2D(Collider2D other)
