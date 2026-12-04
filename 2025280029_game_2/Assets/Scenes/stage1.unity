@@ -667,6 +667,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!4 &252921714
 Transform:
@@ -775,6 +776,7 @@ MonoBehaviour:
         m_CallState: 2
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!4 &264462840
 Transform:
@@ -1181,6 +1183,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!4 &316875746
 Transform:
@@ -1999,6 +2002,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 129069607}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!58 &606953175
 CircleCollider2D:
@@ -2998,6 +3002,7 @@ MonoBehaviour:
         m_CallState: 2
   prompt: {fileID: 1994679090}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!58 &877501382
 CircleCollider2D:
@@ -3203,6 +3208,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!4 &918180769
 Transform:
@@ -11692,6 +11698,7 @@ MonoBehaviour:
         m_CallState: 2
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!4 &1182037544
 Transform:
@@ -11952,6 +11959,7 @@ MonoBehaviour:
         m_CallState: 2
   prompt: {fileID: 1018319070}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!1 &1222771351
 GameObject:
@@ -12329,6 +12337,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 1
   linesAfterAdreaHouse:
   - speaker: "\uB098"
     text: "\uB611\uB611 \uBB38\uC744 \uB450\uB4DC\uB838\uB2E4."
@@ -12341,6 +12350,12 @@ MonoBehaviour:
     portrait: {fileID: 0}
   - speaker: "\uB098"
     text: "\uC800\uAE30 \uD639\uC2DC \uC9D1\uC5D0 \uACC4\uC2E0\uAC00\uC694?"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: ...........
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: ...............................
     portrait: {fileID: 0}
 --- !u!4 &1331917856
 Transform:
@@ -12422,6 +12437,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!1 &1369998614
 GameObject:
@@ -12638,6 +12654,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 1801672266}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!58 &1468321126
 CircleCollider2D:
@@ -12985,6 +13002,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 231823090}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!58 &1518596150
 CircleCollider2D:
@@ -31828,6 +31846,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!4 &1728594454
 Transform:
@@ -32004,6 +32023,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!1 &1780705426
 GameObject:
@@ -32331,6 +32351,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!4 &1814942697
 Transform:
@@ -32544,6 +32565,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse:
   - speaker: "\uB098"
     text: "\uB611\uB611 \uBB38\uC744 \uB450\uB4DC\uB838\uB2E4."
@@ -32742,6 +32764,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 317357956}
   dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
   linesAfterAdreaHouse: []
 --- !u!58 &2026050684
 CircleCollider2D:

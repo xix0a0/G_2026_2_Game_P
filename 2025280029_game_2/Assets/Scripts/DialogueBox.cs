@@ -1,7 +1,9 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
 using UnityEngine.UI;
+
 public class DialogueBox : MonoBehaviour
 {
     public GameObject panel;
@@ -19,46 +21,68 @@ public class DialogueBox : MonoBehaviour
     public Image portraitlmage;
 
     void Update()
-     {
-      Keyboard kb = Keyboard.current;
-      if (choosing)
-      {
-       if (kb.digit1Key.wasPressedThisFrame) { Choose(1); }
-       else if (kb.digit2Key.wasPressedThisFrame) { Choose(2); }
-      }
-      else if (kb.eKey.wasPressedThisFrame)
-      {
-       if (isOpen) { Next(); }
-       else if (nearTalk != null) { Open(nearTalk); }
-       else if (nearDoor != null) { nearDoor.Use(); }
-      }
-     }
+    {
+        Keyboard kb = Keyboard.current;
+
+        if (kb == null) return;
+
+        if (choosing)
+        {
+            if (kb.digit1Key.wasPressedThisFrame) { Choose(1); }
+            else if (kb.digit2Key.wasPressedThisFrame) { Choose(2); }
+        }
+        else if (kb.eKey.wasPressedThisFrame)
+        {
+            if (isOpen) { Next(); }
+            else if (nearTalk != null) { Open(nearTalk); }
+            else if (nearDoor != null) { nearDoor.Use(); }
+        }
+    }
 
     public void Open(Talk talk)
-
     {
-        current=talk;
+        current = talk;
         index = 0;
         isOpen = true;
         panel.SetActive(true);
         ShowLine();
     }
+
     void ShowLine()
     {
-        nameText.text=current.lines[index].speaker;
+        nameText.text = current.lines[index].speaker;
         bodyText.text = current.lines[index].text;
+
         Sprite face = current.lines[index].portrait;
         portraitlmage.sprite = face;
-        portraitlmage.gameObject.SetActive(face !=null);
-        bool last = index == current.lines.Length -1;
-        if(last&&current.choice1!=""){ShowChoices();}
+        portraitlmage.gameObject.SetActive(face != null);
+
+        bool last = index == current.lines.Length - 1;
+
+        if (last && current.choice1 != "")
+        {
+            ShowChoices();
+        }
     }
+
     void Next()
     {
         index += 1;
-        if (index < current.lines.Length) { ShowLine(); }
-        else { Close();}
+
+        if (index < current.lines.Length)
+        {
+            ShowLine();
+        }
+        else
+        {
+            Talk finishedTalk = current;
+
+            Close();
+
+            finishedTalk.onDialogueEnd.Invoke();
+        }
     }
+
     void ShowChoices()
     {
         choosing = true;
@@ -70,10 +94,19 @@ public class DialogueBox : MonoBehaviour
     void Choose(int number)
     {
         Talk chosen = current;
+
         Close();
-        if(number==1){chosen.onChoice1.Invoke();}
-        else { chosen.onChoice2.Invoke(); }
+
+        if (number == 1)
+        {
+            chosen.onChoice1.Invoke();
+        }
+        else
+        {
+            chosen.onChoice2.Invoke();
+        }
     }
+
     void Close()
     {
         choosing = false;
@@ -81,5 +114,4 @@ public class DialogueBox : MonoBehaviour
         panel.SetActive(false);
         choicePanel.SetActive(false);
     }
-
 }
