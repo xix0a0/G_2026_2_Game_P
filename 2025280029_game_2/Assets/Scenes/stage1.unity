@@ -301,6 +301,37 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &101156193
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 101156194}
+  m_Layer: 0
+  m_Name: HouseSpawn
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &101156194
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 101156193}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 27.85, y: -36.2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 956787654}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &115129154
 GameObject:
   m_ObjectHideFlags: 0
@@ -542,12 +573,12 @@ GameObject:
   - component: {fileID: 159327861}
   - component: {fileID: 159327862}
   m_Layer: 0
-  m_Name: NeighborNPC
+  m_Name: NeighborNPC 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &159327859
 SpriteRenderer:
   serializedVersion: 2
@@ -619,7 +650,8 @@ Transform:
   m_LocalPosition: {x: -4.076, y: 7.872, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1402017517}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &159327861
@@ -656,7 +688,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0072894096, y: 0.12027359}
+  m_Offset: {x: 0.101778865, y: -0.32327104}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -666,7 +698,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.7958994, y: 0.8219528}
+  m_Size: {x: 1.7702425, y: 1.7090421}
   m_EdgeRadius: 0
 --- !u!114 &159327862
 MonoBehaviour:
@@ -681,7 +713,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
   lines:
-  - speaker: "\uC774\uC6C3\uC8FC\uBBFC1"
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
     text: "\uBB34\uC2A8 \uC77C \uC774\uC2E0\uAC00\uC694?"
     portrait: {fileID: 0}
   - speaker: "\uB098"
@@ -692,23 +724,30 @@ MonoBehaviour:
     text: "\uD639\uC2DC \uC544\uB4DC\uB808\uC544\uC528\uAC00 \uC5B4\uB514 \uAC14\uB294\uC9C0
       \uC54C \uC218 \uC788\uC744\uAE4C\uC694?"
     portrait: {fileID: 0}
-  - speaker: "\uC774\uC6C3\uC8FC\uBBFC1"
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
     text: ............
     portrait: {fileID: 0}
   - speaker: "\uB098"
     text: ............
     portrait: {fileID: 0}
-  - speaker: "\uC774\uC6C3\uC8FC\uBBFC1"
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
     text: ............
     portrait: {fileID: 0}
-  - speaker: "\uC774\uC6C3\uC8FC\uBBFC"
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
     text: "\uC800\uB294 \uC544\uBB34\uAC83\uB3C4 \uBAB0\uB77C\uC694."
     portrait: {fileID: 0}
   - speaker: "\uB098"
-    text: "(\uBB58 \uBAA8\uB978\uB2E4\uB294\uAC70\uC9C0?)"
+    text: "\uB124?"
     portrait: {fileID: 0}
-  - speaker: "\uC774\uC6C3\uC8FC\uBBFC1"
-    text: 
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: "\uBAB0\uB77C\uC694! \uC544\uB4DC\uB808\uC544\uC528\uB294 \uC5B4\uC81C
+      \uC774\uD6C4\uB85C \uBCF8\uC801\uC774 \uC5C6\uB2E8 \uB9D0\uC774\uC608\uC694!!
+      \uAC00\uC138\uC694!"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "( \uC65C \uD654\uAC00 \uB09C\uAC70\uC9C0? \uC544\uB2C8 \uB450\uB824\uC6CC\uBCF4\uC774\uB294\uAC83
+      \uAC19\uAE30\uB3C4.. \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB354 \uC774\uC0C1 \uB9D0\uC744
+      \uAC78\uC5B4\uBD24\uC790 \uC88B\uC9C0 \uC54A\uC744 \uAC83 \uAC19\uB2E4.)"
     portrait: {fileID: 0}
   choice1: 
   choice2: 
@@ -718,22 +757,74 @@ MonoBehaviour:
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
-  prompt: {fileID: 0}
-  dialogueBox: {fileID: 0}
+  prompt: {fileID: 1402017515}
+  dialogueBox: {fileID: 2064006896}
   useAdreaHouseProgress: 0
-  linesAfterAdreaHouse: []
+  linesAfterAdreaHouse:
+  - speaker: 
+    text: 
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uC800 \uC544\uB4DC\uB808\uC544\uC528\uC5D0\uAC8C \uC804\uD574\uC904 \uBB3C\uAC74\uC774
+      \uC788\uB294\uB370 \uC9D1\uC5D0 \uC5C6\uC73C\uC2DC\uB354\uB77C\uAD6C\uC694"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uD639\uC2DC \uC544\uB4DC\uB808\uC544\uC528\uAC00 \uC5B4\uB514 \uAC14\uB294\uC9C0
+      \uC54C \uC218 \uC788\uC744\uAE4C\uC694?"
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: "\uC800\uB294 \uC544\uBB34\uAC83\uB3C4 \uBAB0\uB77C\uC694."
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uB124?"
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: "\uBAB0\uB77C\uC694! \uC544\uB4DC\uB808\uC544\uC528\uB294 \uC5B4\uC81C
+      \uC774\uD6C4\uB85C \uBCF8\uC801\uC774 \uC5C6\uB2E8 \uB9D0\uC774\uC608\uC694!!
+      \uAC00\uC138\uC694!"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "( \uC65C \uD654\uAC00 \uB09C\uAC70\uC9C0? \uC544\uB2C8 \uB450\uB824\uC6CC\uBCF4\uC774\uB294\uAC83
+      \uAC19\uAE30\uB3C4.. \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB354 \uC774\uC0C1 \uB9D0\uC744
+      \uAC78\uC5B4\uBD24\uC790 \uC88B\uC9C0 \uC54A\uC744 \uAC83 \uAC19\uB2E4.)"
+    portrait: {fileID: 0}
   onDialogueEnd:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 159327862}
+        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
+        m_MethodName: ExitNpc
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   npcToShow: {fileID: 0}
   playerToPush: {fileID: 0}
   playerPushDirection: {x: 0, y: -1}
   pushDistance: 1
   pushDuration: 0.4
-  walkOutAfterDialogue: 0
-  exitTarget: {fileID: 0}
+  walkOutAfterDialogue: 1
+  exitTarget: {fileID: 1331917856}
   exitSpeed: 2
-  playerToUnlock: {fileID: 0}
+  playerToUnlock: {fileID: 994646981}
+  backWalkSprites:
+  - {fileID: 334876292, guid: 1e45388360caaee46a4bf37546ca2d2f, type: 3}
+  - {fileID: -373367178, guid: 1e45388360caaee46a4bf37546ca2d2f, type: 3}
+  walkFrameTime: 0.15
 --- !u!1 &231823090
 GameObject:
   m_ObjectHideFlags: 0
@@ -886,6 +977,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!4 &252921714
 Transform:
   m_ObjectHideFlags: 0
@@ -1007,6 +1100,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!4 &264462840
 Transform:
   m_ObjectHideFlags: 0
@@ -1426,6 +1521,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!4 &316875746
 Transform:
   m_ObjectHideFlags: 0
@@ -1760,6 +1857,97 @@ RectTransform:
   m_AnchoredPosition: {x: 368.13, y: -212.01}
   m_SizeDelta: {x: 736.25, y: 151.1352}
   m_Pivot: {x: 0.49999994, y: 0.4999999}
+--- !u!1 &381227558
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 381227560}
+  - component: {fileID: 381227559}
+  m_Layer: 0
+  m_Name: Prompt
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!212 &381227559
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 381227558}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 5
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -4912519327620469546, guid: 0e583abeaa46ebc479ae19c8e6aeb23e, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!4 &381227560
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 381227558}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 12.576, y: -2.3720002, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1437117662}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &396183283
 GameObject:
   m_ObjectHideFlags: 0
@@ -2258,6 +2446,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!58 &606953175
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -3270,6 +3460,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!58 &877501382
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -3488,6 +3680,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!4 &918180769
 Transform:
   m_ObjectHideFlags: 0
@@ -3720,6 +3914,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 101156194}
   - {fileID: 1230911388}
   - {fileID: 1369998615}
   - {fileID: 301523349}
@@ -3880,7 +4075,7 @@ Transform:
   m_GameObject: {fileID: 994646976}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -11.37, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -9747,6 +9942,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!4 &1182037544
 Transform:
   m_ObjectHideFlags: 0
@@ -10020,6 +10217,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!1 &1222771351
 GameObject:
   m_ObjectHideFlags: 0
@@ -10418,9 +10617,21 @@ MonoBehaviour:
     portrait: {fileID: 0}
   onDialogueEnd:
     m_PersistentCalls:
-      m_Calls: []
-  npcToShow: {fileID: 0}
-  playerToPush: {fileID: 0}
+      m_Calls:
+      - m_Target: {fileID: 1331917855}
+        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
+        m_MethodName: ShowNpcAndPushPlayer
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  npcToShow: {fileID: 159327858}
+  playerToPush: {fileID: 994646981}
   playerPushDirection: {x: 0, y: -1}
   pushDistance: 1
   pushDuration: 0.4
@@ -10428,6 +10639,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!4 &1331917856
 Transform:
   m_ObjectHideFlags: 0
@@ -10437,7 +10650,7 @@ Transform:
   m_GameObject: {fileID: 1331917854}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 12.4567, y: -0.7196603, z: 0}
+  m_LocalPosition: {x: -1.08, y: 1.76, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10522,6 +10735,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!1 &1369998614
 GameObject:
   m_ObjectHideFlags: 0
@@ -10609,6 +10824,362 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 1
+--- !u!1 &1402017515
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1402017517}
+  - component: {fileID: 1402017516}
+  m_Layer: 0
+  m_Name: Prompt
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!212 &1402017516
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1402017515}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 5
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -4912519327620469546, guid: 0e583abeaa46ebc479ae19c8e6aeb23e, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!4 &1402017517
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1402017515}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 12.576, y: -2.3720002, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 159327860}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1437117658
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1437117662}
+  - component: {fileID: 1437117661}
+  - component: {fileID: 1437117660}
+  - component: {fileID: 1437117659}
+  m_Layer: 0
+  m_Name: NeighborNPC 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1437117659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437117658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 514dd9ea9ff73f94188a9b0867226b39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Talk
+  lines:
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: "\uBB34\uC2A8 \uC77C \uC774\uC2E0\uAC00\uC694?"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uC800 \uC544\uB4DC\uB808\uC544\uC528\uC5D0\uAC8C \uC804\uD574\uC904 \uBB3C\uAC74\uC774
+      \uC788\uB294\uB370 \uC9D1\uC5D0 \uC5C6\uC73C\uC2DC\uB354\uB77C\uAD6C\uC694"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uD639\uC2DC \uC544\uB4DC\uB808\uC544\uC528\uAC00 \uC5B4\uB514 \uAC14\uB294\uC9C0
+      \uC54C \uC218 \uC788\uC744\uAE4C\uC694?"
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: "\uC800\uB294 \uC544\uBB34\uAC83\uB3C4 \uBAB0\uB77C\uC694."
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uB124?"
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: "\uBAB0\uB77C\uC694! \uC544\uB4DC\uB808\uC544\uC528\uB294 \uC5B4\uC81C
+      \uC774\uD6C4\uB85C \uBCF8\uC801\uC774 \uC5C6\uB2E8 \uB9D0\uC774\uC608\uC694!!
+      \uAC00\uC138\uC694!"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "( \uC65C \uD654\uAC00 \uB09C\uAC70\uC9C0? \uC544\uB2C8 \uB450\uB824\uC6CC\uBCF4\uC774\uB294\uAC83
+      \uAC19\uAE30\uB3C4.. \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB354 \uC774\uC0C1 \uB9D0\uC744
+      \uAC78\uC5B4\uBD24\uC790 \uC88B\uC9C0 \uC54A\uC744 \uAC83 \uAC19\uB2E4.)"
+    portrait: {fileID: 0}
+  choice1: 
+  choice2: 
+  onChoice1:
+    m_PersistentCalls:
+      m_Calls: []
+  onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  prompt: {fileID: 381227558}
+  dialogueBox: {fileID: 2064006896}
+  useAdreaHouseProgress: 0
+  linesAfterAdreaHouse:
+  - speaker: 
+    text: 
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uC800 \uC544\uB4DC\uB808\uC544\uC528\uC5D0\uAC8C \uC804\uD574\uC904 \uBB3C\uAC74\uC774
+      \uC788\uB294\uB370 \uC9D1\uC5D0 \uC5C6\uC73C\uC2DC\uB354\uB77C\uAD6C\uC694"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uD639\uC2DC \uC544\uB4DC\uB808\uC544\uC528\uAC00 \uC5B4\uB514 \uAC14\uB294\uC9C0
+      \uC54C \uC218 \uC788\uC744\uAE4C\uC694?"
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: ............
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: "\uC800\uB294 \uC544\uBB34\uAC83\uB3C4 \uBAB0\uB77C\uC694."
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uB124?"
+    portrait: {fileID: 0}
+  - speaker: "\uC774\uC6C3\uC8FC\uBBFC 1"
+    text: "\uBAB0\uB77C\uC694! \uC544\uB4DC\uB808\uC544\uC528\uB294 \uC5B4\uC81C
+      \uC774\uD6C4\uB85C \uBCF8\uC801\uC774 \uC5C6\uB2E8 \uB9D0\uC774\uC608\uC694!!
+      \uAC00\uC138\uC694!"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "( \uC65C \uD654\uAC00 \uB09C\uAC70\uC9C0? \uC544\uB2C8 \uB450\uB824\uC6CC\uBCF4\uC774\uB294\uAC83
+      \uAC19\uAE30\uB3C4.. \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB354 \uC774\uC0C1 \uB9D0\uC744
+      \uAC78\uC5B4\uBD24\uC790 \uC88B\uC9C0 \uC54A\uC744 \uAC83 \uAC19\uB2E4.)"
+    portrait: {fileID: 0}
+  onDialogueEnd:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1437117659}
+        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
+        m_MethodName: ExitNpc
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  npcToShow: {fileID: 0}
+  playerToPush: {fileID: 0}
+  playerPushDirection: {x: 0, y: -1}
+  pushDistance: 1
+  pushDuration: 0.4
+  walkOutAfterDialogue: 1
+  exitTarget: {fileID: 1911973881}
+  exitSpeed: 2
+  playerToUnlock: {fileID: 994646981}
+  backWalkSprites:
+  - {fileID: 2437321035232999469, guid: 2fba413593d26a94482cb2fce1d1813f, type: 3}
+  - {fileID: 587919321487373284, guid: 2fba413593d26a94482cb2fce1d1813f, type: 3}
+  walkFrameTime: 0.15
+--- !u!61 &1437117660
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437117658}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.101778865, y: -0.32327104}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1.0625}
+    newSize: {x: 1, y: 1.0625}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.7702425, y: 1.7090421}
+  m_EdgeRadius: 0
+--- !u!212 &1437117661
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437117658}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 3
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -9169769627644932876, guid: 2fba413593d26a94482cb2fce1d1813f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1.0625}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!4 &1437117662
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437117658}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 29.609, y: 7.188, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 381227560}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1444847565
 GameObject:
   m_ObjectHideFlags: 0
@@ -10751,6 +11322,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!58 &1468321126
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -11111,6 +11684,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!58 &1518596150
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -55817,6 +56392,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!4 &1728594454
 Transform:
   m_ObjectHideFlags: 0
@@ -55917,8 +56494,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 1
+  m_Offset: {x: 0, y: 0.27630663}
+  m_Radius: 0.7236934
 --- !u!1 &1772629423
 GameObject:
   m_ObjectHideFlags: 0
@@ -56006,6 +56583,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!1 &1780705426
 GameObject:
   m_ObjectHideFlags: 0
@@ -56346,6 +56925,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!4 &1814942697
 Transform:
   m_ObjectHideFlags: 0
@@ -56526,7 +57107,7 @@ Transform:
   m_GameObject: {fileID: 1911973880}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 12.4567, y: -0.7196603, z: 0}
+  m_LocalPosition: {x: -1.06, y: 1.68, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -56558,7 +57139,7 @@ MonoBehaviour:
       m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 2064006896}
-  useAdreaHouseProgress: 0
+  useAdreaHouseProgress: 1
   linesAfterAdreaHouse:
   - speaker: "\uB098"
     text: "\uB611\uB611 \uBB38\uC744 \uB450\uB4DC\uB838\uB2E4."
@@ -56574,9 +57155,21 @@ MonoBehaviour:
     portrait: {fileID: 0}
   onDialogueEnd:
     m_PersistentCalls:
-      m_Calls: []
-  npcToShow: {fileID: 0}
-  playerToPush: {fileID: 0}
+      m_Calls:
+      - m_Target: {fileID: 1911973882}
+        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
+        m_MethodName: ShowNpcAndPushPlayer
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  npcToShow: {fileID: 1437117658}
+  playerToPush: {fileID: 994646981}
   playerPushDirection: {x: 0, y: -1}
   pushDistance: 1
   pushDuration: 0.4
@@ -56584,6 +57177,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!1 &1912299724
 GameObject:
   m_ObjectHideFlags: 0
@@ -56614,7 +57209,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7217697ee9cf33747b4199898a3951b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneMove
-  sceneName: SampleScene 2
+  sceneName: stage2
   resetData: 0
 --- !u!61 &1912299726
 BoxCollider2D:
@@ -56671,7 +57266,7 @@ Transform:
   m_GameObject: {fileID: 1912299724}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.51, y: -7.47, z: 0}
+  m_LocalPosition: {x: 1.44, y: -15.34, z: 0}
   m_LocalScale: {x: 21.05, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -69247,6 +69842,8 @@ MonoBehaviour:
   exitTarget: {fileID: 0}
   exitSpeed: 2
   playerToUnlock: {fileID: 0}
+  backWalkSprites: []
+  walkFrameTime: 0.15
 --- !u!58 &2026050684
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -69635,3 +70232,4 @@ SceneRoots:
   - {fileID: 1961837968}
   - {fileID: 1912299727}
   - {fileID: 159327860}
+  - {fileID: 1437117662}

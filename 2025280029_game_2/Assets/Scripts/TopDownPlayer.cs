@@ -123,6 +123,7 @@ public class TopDownPlayer : MonoBehaviour
 
         movementLocked = false;
     }
+
     public void SetMovementLocked(bool locked)
     {
         movementLocked = locked;

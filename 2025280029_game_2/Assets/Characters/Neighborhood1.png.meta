@@ -122,7 +122,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Neighborhood1_1
+      name: Neighborhood1_3
       rect:
         serializedVersion: 2
         x: 0
@@ -137,8 +137,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7a2a3d0aa1121cf4aba5a557b03b0673
-      internalID: -1196328224
+      spriteID: 745195a42359eca40b94f194881549b4
+      internalID: 361779433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neighborhood1_4
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 34
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c85b27f83c0544f44accf590f0d759e0
+      internalID: 334876292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neighborhood1_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 34
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f2956715add420478a4777b0fbe4c68
+      internalID: -373367178
       vertices: []
       indices: 
       edges: []
@@ -161,6 +205,10 @@ TextureImporter:
     nameFileIdTable:
       Neighborhood1_0: 917075195110869801
       Neighborhood1_1: -1196328224
+      Neighborhood1_2: 1329835488
+      Neighborhood1_3: 361779433
+      Neighborhood1_4: 334876292
+      Neighborhood1_5: -373367178
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
